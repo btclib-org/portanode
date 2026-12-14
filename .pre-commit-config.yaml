@@ -157,7 +157,7 @@ repos:
   # binary, which the hook repository's setup.cfg pins by sha256, and
   # --write rewrites a file whose layout differs.
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: 479be5958357ba5ab65ce47172117348516860e9 # frozen: v3.14.1-1
+    rev: f610ff2b04f2e83e576ee003a985cff981e338fe  # frozen: v3.15.0-1
     hooks:
       - id: shfmt
         args:
@@ -307,7 +307,7 @@ repos:
   # the one every repository of the organization carries: prose moves
   # between them, and a paragraph that lints in one has to lint here
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: c01a1853c19b175aee6a09f24e2ad9b748c485ad  # frozen: v0.24.1
+    rev: d4df4cec471ce155946474590d7b95920f623ccb  # frozen: v0.24.2
     hooks:
       - id: markdownlint-cli2
         name: markdownlint-cli2 (in place fixes)
@@ -555,7 +555,7 @@ repos:
           sys.exit(failed)
           '
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: c035d5c3fc2ce295b961030061d09de67d9203dc  # frozen: v3.10.1
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91  # frozen: v3.10.3
     hooks:
       - id: prettier
         name: prettier (yaml and jsonc, in place fixes)
@@ -594,7 +594,7 @@ repos:
   # reads every workflow and goes further than the schema does, into
   # expressions, contexts and runner labels
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 39478bf2c099a58683d3f1aedf675105318b078d # frozen: 0.39.0
+    rev: d1da4c0f8c655437c971dd11256394e34b4dbedd  # frozen: 0.40.0
     hooks:
       - id: check-dependabot
       # .github/ISSUE_TEMPLATE/ is read the same way and by nothing else
@@ -637,7 +637,7 @@ repos:
   # grant, a reason on the grant's own line, or an inline decline with its
   # reason beside it.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 06a39750ec31860bb44f2acf67182c40016cd1e7 # frozen: v1.32.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
     hooks:
       - id: zizmor
         # offline is what it does by default, said out loud: it warns
